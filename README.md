@@ -18,3 +18,5 @@
 
 - [用户协议](https://qiuma111.github.io/LaoJi-Privacy/terms.html)
 - [隐私政策](https://qiuma111.github.io/LaoJi-Privacy/privacy.html)
+- English · [Terms of Use](https://qiuma111.github.io/LaoJi-Privacy/terms-en.html) · [Privacy Policy](https://qiuma111.github.io/LaoJi-Privacy/privacy-en.html)
+- Español · [Condiciones de uso](https://qiuma111.github.io/LaoJi-Privacy/terms-es.html) · [Política de privacidad](https://qiuma111.github.io/LaoJi-Privacy/privacy-es.html)

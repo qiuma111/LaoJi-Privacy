@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>老己 - 用户服务协议</title>
+    <link rel="alternate" hreflang="zh-CN" href="https://qiuma111.github.io/LaoJi-Privacy/terms.html">
+    <link rel="alternate" hreflang="en" href="https://qiuma111.github.io/LaoJi-Privacy/terms-en.html">
+    <link rel="alternate" hreflang="es" href="https://qiuma111.github.io/LaoJi-Privacy/terms-es.html">
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -63,10 +66,46 @@
         li {
             margin: 8px 0;
         }
+
+        .languages {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            padding: 4px;
+            width: fit-content;
+            max-width: 100%;
+            background: #f1f4f8;
+            border-radius: 12px;
+            box-sizing: border-box;
+        }
+        .languages a {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            padding: 0 12px;
+            color: #164b80;
+            border-radius: 9px;
+            text-decoration: none;
+            font-size: 15px;
+        }
+        .languages a[aria-current] {
+            color: #fff;
+            background: #174e83;
+            font-weight: 600;
+        }
+        .languages a:hover, .languages a:focus-visible { text-decoration: underline; }
+        @media (max-width: 375px) {
+            .languages a { padding: 0 7px; font-size: 14px; }
+        }
     </style>
 </head>
 
 <body>
+    <nav class="languages" aria-label="语言">
+        <a lang="zh-CN" hreflang="zh-CN" href="terms.html" aria-current="page">简体中文</a>
+        <a lang="en" hreflang="en" href="terms-en.html">English</a>
+        <a lang="es" hreflang="es" href="terms-es.html">Español</a>
+    </nav>
     <h1>《老己》用户服务协议</h1>
     <p><strong>生效日期：</strong>2026年12月30日</p>
     <p><strong>版本：</strong>2.6</p>
